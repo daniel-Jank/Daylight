@@ -1,0 +1,13 @@
+* text=auto
+
+# macOS 安装脚本必须是 LF，否则 zsh 无法执行
+*.command text eol=lf
+*.js      text eol=lf
+*.cjs     text eol=lf
+*.py      text eol=lf
+*.c       text eol=lf
+*.h       text eol=lf
+*.md      text eol=lf
+
+*.exe  binary
+*.png  binary

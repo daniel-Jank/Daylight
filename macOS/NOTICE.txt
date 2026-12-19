@@ -1,0 +1,5 @@
+Daylight uses a modified digit subset of Open Sans.
+Digitized data copyright (c) 2010-2011, Google Corporation.
+Apache License 2.0 (see LICENSE-OpenSans.txt).
+Changes: extracted numeric contours at five weights, converted to quadratic edge data,
+redesigned the numeral 1, added round separators and custom spacing.
